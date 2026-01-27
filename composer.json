@@ -9,7 +9,7 @@
     "phalcon/ide-stubs": "^3.4",
     "phalcon/devtools": "^3.4",
     "mockery/mockery": "^1.2",
-    "phpunit/phpunit": "7",
+    "phpunit/phpunit": "8.5.52",
     "phalcon/incubator": "^3.4"
   },
   "autoload": {
